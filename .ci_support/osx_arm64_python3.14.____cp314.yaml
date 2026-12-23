@@ -1,40 +1,38 @@
+MACOSX_SDK_VERSION:
+- '11.0'
 c_stdlib:
-- vs
+- macosx_deployment_target
+c_stdlib_version:
+- '11.0'
 channel_sources:
 - conda-forge
 channel_targets:
-- conda-forge main
+- ramonaoptics main
 cxx_compiler:
-- vs
+- clangxx
 cxx_compiler_version:
-- '2022'
+- '22'
 fmt:
 - '12.1'
+macos_machine:
+- arm64-apple-darwin20.0.0
 openssl:
 - '3.5'
 pin_run_as_build:
   python:
     min_pin: x.x
     max_pin: x.x
-pybind11:
-- '2'
-- '3'
 pybind11_abi:
-- '4'
 - '12'
 python:
 - 3.14.* *_cp314
-- 3.15.* *_cp315
 python_min:
-- '3.14'
+- '3.11'
 simdjson:
 - '5.4'
 spdlog:
 - '1.17'
 target_platform:
-- win-arm64
-zip_keys:
-- - pybind11
-  - pybind11_abi
+- osx-arm64
 zstd:
 - '1.6'
